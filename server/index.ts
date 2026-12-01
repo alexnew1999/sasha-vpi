@@ -192,7 +192,9 @@ async function resolveTurn(_db: any, _game: any, _orders: { player_name: string;
 // app.listen(+(process.env.PORT || 3001), () => console.log('API on', process.env.PORT || 3001));
 export { app };
 
-if (!process.env.NETLIFY) {
+// Importing this module from the Netlify function must not bind a port.
+const serverlessRuntime = process.env.NETLIFY || process.env.AWS_LAMBDA_FUNCTION_NAME;
+if (!serverlessRuntime) {
   const PORT = process.env.PORT || 3000;
   app.listen(PORT, () => console.log(`Server running on ${PORT}`));
 }
