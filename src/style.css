@@ -1,0 +1,21 @@
+:root { color-scheme: light dark; font-family: system-ui, sans-serif; }
+body { margin: 0; }
+.layout { display: grid; grid-template-columns: 1fr 340px; grid-template-rows: auto 1fr; height: 100vh; }
+header { grid-column: 1 / 3; display: flex; gap: 8px; align-items: center; padding: 8px 12px; border-bottom: 1px solid #8884; }
+header button { margin-left: auto; }
+.map { width: 100%; height: 100%; background: #123; min-height: 0; }
+aside { overflow: auto; padding: 8px; border-left: 1px solid #8884; }
+.card { border: 1px solid #8886; border-radius: 8px; padding: 12px; margin-bottom: 8px; display: flex; flex-direction: column; gap: 6px; }
+.login { max-width: 320px; margin: 15vh auto; }
+label { display: flex; flex-direction: column; font-size: 12px; gap: 2px; }
+input, select, textarea, button { font: inherit; padding: 6px; }
+.row { border-top: 1px dashed #8886; padding-top: 6px; display: flex; flex-direction: column; gap: 4px; }
+.danger { background: #b33; color: #fff; border: 0; border-radius: 6px; }
+.err { color: #d33; } .hint { font-size: 12px; opacity: .7; }
+@media (max-width: 800px) { .layout { grid-template-columns: 1fr; grid-template-rows: auto 50vh 1fr; } header { grid-column: 1; } }
+.mapwrap { position: relative; min-height: 0; display: flex; }
+.nopos { position: absolute; left: 8px; bottom: 8px; background: #000a; color: #fff; padding: 4px 8px; border-radius: 6px; }
+.nopos a { color: #8cf; }
+.tabs { display: flex; gap: 4px; } .tabs .on { font-weight: 700; }
+details { border-top: 1px dashed #8886; padding: 4px 0; display: flex; flex-direction: column; gap: 4px; }
+.inline{flex-direction:row;align-items:center;gap:4px;font-size:13px}
